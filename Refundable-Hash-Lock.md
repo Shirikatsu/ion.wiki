@@ -1,3 +1,5 @@
+This design allows cross-chain atomic value transfers between two turing-complete blockchains. It requires that both participants are also active on both chains and can readily monitor them. This mechanism relies on each user having visibility of the other blockchain as hash pre-images used for verifying the withdrawals/refunds will be made visible via this method.
+
 [[images/bidirectional-atomic-swap.png]]
 
 1) Bob selects _RefundRef_
